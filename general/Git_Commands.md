@@ -16,6 +16,8 @@ git push -u origin main
 
 pip install fastapi uvicorn[standard]
 
+
+uvicorn main:app --reload
 # ╔══════════════════════════════════════════════════════╗
 # ║   BASIC GIT COMMANDS                                 ║
 # ╚══════════════════════════════════════════════════════╝
@@ -25,6 +27,8 @@ git commit -m "base"
 git push                     
 
 uvicorn app.main:app --reload
+uvicorn mongo_backend.main:app --reload
+uvicorn mysql_server.main:app --reload
 
 # ╔══════════════════════════════════════════════════════╗
 # ║   GIT BRANCH WORKFLOW                                ║
@@ -34,7 +38,7 @@ uvicorn app.main:app --reload
 git branch
 
 # Create a new branch
-git checkout -b olympic_table/csv_to_sql
+git checkout -b  local
 git checkout aharon
 
 # Stage changes
@@ -49,7 +53,7 @@ git push -u origin aharon/server-b
 
 # Switch between branches
 git checkout main
-git checkout title/branch_purpose
+git checkout local
 
 # Merge branch into main
 git checkout main

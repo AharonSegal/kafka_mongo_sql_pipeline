@@ -6,3 +6,4 @@ pydantic
 pydantic[email]
 confluent-kafka
 bcrypt
+mysql-connector-python
